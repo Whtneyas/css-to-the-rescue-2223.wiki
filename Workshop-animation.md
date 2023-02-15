@@ -26,7 +26,7 @@ Om iets te animeren moet je eerst keyframes gebruiken.Naast de keyframe moet je 
 :indeterminate: wanneer een radio button niet gecheckt is. Checkbox heeft geen indeterminate state.
 :target: Specifiek ding stylen of selecteren 
 
-open attribute : 
+open attribute 
 
 
 
