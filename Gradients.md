@@ -30,3 +30,8 @@ Combining two gradients.
 ### Patterns 
 radial gradient 
 (
+
+
+Bronnen :
+ Singlediv.com
+css battle
