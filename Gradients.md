@@ -33,5 +33,7 @@ radial gradient
 
 
 Bronnen :
- Singlediv.com
-css battle
+
+*  Singlediv.com
+*  css battle
+*  css3patterns
