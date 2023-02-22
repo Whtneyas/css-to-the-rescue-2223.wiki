@@ -1,4 +1,4 @@
-[filters](https://github.com/Whtneyas/css-to-the-rescue-2223/wiki/filters)[Week 1 ](https://github.com/Whtneyas/css-to-the-rescue-2223/wiki/Week-1)
+[Week 1 ](https://github.com/Whtneyas/css-to-the-rescue-2223/wiki/Week-1)
 
 ### Week 2 
 * [Workshop](https://github.com/Whtneyas/css-to-the-rescue-2223/wiki/Workshop-animation)
@@ -14,7 +14,8 @@
 
 Week 3 
 
-[Gradients](https://github.com/Whtneyas/css-to-the-rescue-2223/wiki/Gradients)
+* [Gradients](https://github.com/Whtneyas/css-to-the-rescue-2223/wiki/Gradients)
+* [filters](https://github.com/Whtneyas/css-to-the-rescue-2223/wiki/filters)
 
 Gast colleges
 
