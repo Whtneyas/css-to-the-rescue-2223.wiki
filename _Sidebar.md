@@ -17,6 +17,8 @@ Week 3
 * [Gradients](https://github.com/Whtneyas/css-to-the-rescue-2223/wiki/Gradients)
 * [filters](https://github.com/Whtneyas/css-to-the-rescue-2223/wiki/filters)
 * [random](https://github.com/Whtneyas/css-to-the-rescue-2223/wiki/random)
+
+
 Gast colleges
 
 [Killian Valkhof](https://github.com/Whtneyas/css-to-the-rescue-2223/wiki/Gast-college)
