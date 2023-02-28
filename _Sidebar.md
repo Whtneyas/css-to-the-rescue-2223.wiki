@@ -8,7 +8,7 @@
 * [Week 1 ](https://github.com/Whtneyas/css-to-the-rescue-2223/wiki/Proces)
 * [Week 2 ](https://github.com/Whtneyas/css-to-the-rescue-2223/wiki/week-2)
 * [Week 3 ](https://github.com/Whtneyas/css-to-the-rescue-2223/wiki/Proces)
-* [Week 4 ](https://github.com/Whtneyas/css-to-the-rescue-2223/wiki/Proces)
+* [Week 4](https://github.com/Whtneyas/css-to-the-rescue-2223/wiki/week-4)
 * [Week 5 ](https://github.com/Whtneyas/css-to-the-rescue-2223/wiki/Proces)
 
 
