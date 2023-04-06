@@ -14,5 +14,7 @@ Gast colleges
 
 [Killian Valkhof](https://github.com/Whtneyas/css-to-the-rescue-2223/wiki/Gast-college)
 
-### Desktop
+### Resit 
+
+[Concept](https://github.com/Whtneyas/css-to-the-rescue-2223/wiki/concept)
 
