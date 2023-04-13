@@ -43,5 +43,11 @@ To  get a better understanding of the different functions. I tried making change
 
 <img width="817" alt="image" src="https://user-images.githubusercontent.com/90154152/231756606-b3a5fa9e-851a-487c-bbe3-3849cd54bc3b.png">
 
+ ## With what i have learn't  i want to make a 3d tv? 
+
+
+## Resources
+https://3dtransforms.desandro.com/3d-transform-functions
+
 
 
